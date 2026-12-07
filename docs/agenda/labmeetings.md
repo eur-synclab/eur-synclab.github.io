@@ -2,10 +2,6 @@
 
 Currently, we meet at regular intervals for different purposes:
 
-<ul>
-
-<li>Weekly stand-up</li>
-
 <li>Labmeetings</li>
 
 <li>Data management meetings</li>
@@ -18,16 +14,11 @@ Currently, we meet at regular intervals for different purposes:
 
 If you would like to attend one of our meetings as attendee or guest speaker, please feel free to send us an email via [this contact form](https://erasmus-synclab.nl/contact/).
 
-## Stand-up
-
-The weekly stand-up is meant to keep each other up to date on our work (and sometimes personal) activities and to ask for help when needed. We all shortly state what we are doing and note whether or not we have something we need help with.
-
 ## Labmeetings
 
 In the labmeetings, labmembers, or external visitors share their latest results or ideas for new research. It is a great opportunity to get feedback in a supportive and welcoming environment. Lab meetings can also be used to practice a (conference) talk.
 
 Collaborators from outside the SYNC lab are more than welcome for labmeetings where research from the specific collaboration is discussed. So do not forget to invite your collaborators when presenting!
-
 
 The schedule of the labmeetings for 2026-2027 (regularly updated):
 
@@ -61,17 +52,17 @@ The schedule of the labmeetings for 2026-2027 (regularly updated):
 
 <li>Tuesday December 1, 2026 11-12:00 (live): lab meeting: Yara Toenders & Robin Smits: Well-B-young, youth perspective on mental wellbeing interventions</li>
 
-<li>Tuesday December 8, 2026 11-12:00 (live): lab meeting: </li>
+<li>Tuesday December 8, 2026 11-12:00 (live): lab meeting: Sophie Sweijen & Sarah Walraven: YoungXperts and Healthy Starts, all about the upcoming Sprint project 
 
-<li>Tuesday December 15, 2026 11-12:00 (live): lab meeting: </li>
+<li>Tuesday December 15, 2026 11-12:00 (live): lab meeting: Yvette Grootjans: GUTS Social GO/NO GO (and a little bit of reward)
 
-<li>Tuesday December 22, 2026 11-12:00 (live): lab meeting: </li>
+<li>Tuesday December 22, 2026 11-12:00 : No lab meeting: Christmas Break
 
-<li>Tuesday January 5, 2027 11-12:00 (live): lab meeting: </li>
+<li>Tuesday January 5, 2027 11-12:00 (live): lab meeting: New year, new SYNC: New year's resolutions, research plans, and wishes for the upcoming year
 
-<li>Tuesday January 12, 2027 11-12:00 (live): lab meeting: </li>
+<li>Tuesday January 12, 2027 11-12:00 (live): lab meeting: Noor Zeeman: Youth perspective on the housing crisis
 
-<li>Tuesday January 19, 2027 11-12:00 (live): lab meeting: </li>
+<li>Tuesday January 19, 2027 11-12:00 (live): lab meeting: Sarah Durston: On her work and upcoming book about our consciousness
 
 <li>Tuesday January 26, 2027 11-12:00 (live): lab meeting: </li>
 
@@ -134,6 +125,5 @@ Upcoming Journal club meetings:
 
 | Date           | Time  |
 |----------------|-------|
-| 31-March-2026  | 15:00 |
-| 30-June-2025   | 11:00 |
-
+| 08-December 2026 | 11:00 |
+| 15-December-2026 | 11:00 |
