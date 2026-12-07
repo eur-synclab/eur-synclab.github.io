@@ -2,10 +2,6 @@
 
 Currently, we meet at regular intervals for different purposes:
 
-<ul>
-
-<li>Weekly stand-up</li>
-
 <li>Labmeetings</li>
 
 <li>Data management meetings</li>
@@ -18,16 +14,11 @@ Currently, we meet at regular intervals for different purposes:
 
 If you would like to attend one of our meetings as attendee or guest speaker, please feel free to send us an email via [this contact form](https://erasmus-synclab.nl/contact/).
 
-## Stand-up
-
-The weekly stand-up is meant to keep each other up to date on our work (and sometimes personal) activities and to ask for help when needed. We all shortly state what we are doing and note whether or not we have something we need help with.
-
 ## Labmeetings
 
 In the labmeetings, labmembers, or external visitors share their latest results or ideas for new research. It is a great opportunity to get feedback in a supportive and welcoming environment. Lab meetings can also be used to practice a (conference) talk.
 
 Collaborators from outside the SYNC lab are more than welcome for labmeetings where research from the specific collaboration is discussed. So do not forget to invite your collaborators when presenting!
-
 
 The schedule of the labmeetings for 2026-2027 (regularly updated):
 
