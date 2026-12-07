@@ -127,4 +127,3 @@ Upcoming Journal club meetings:
 |----------------|-------|
 | 08-December 2026 | 11:00 |
 | 15-December-2026 | 11:00 |
-
