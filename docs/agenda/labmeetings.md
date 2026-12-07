@@ -134,6 +134,6 @@ Upcoming Journal club meetings:
 
 | Date           | Time  |
 |----------------|-------|
-| 31-March-2026  | 15:00 |
-| 30-June-2025   | 11:00 |
+| 08-December 2026 | 11:00 |
+| 15-December-2026 | 11:00 |
 
